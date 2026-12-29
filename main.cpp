@@ -70,6 +70,7 @@ int main() {
     int choice;
 
     do {
+        cout << "\n===== STUDENT GRADE MANAGER =====";
         cout << "\n1. Add Student";
         cout << "\n2. Search Student";
         cout << "\n3. Class Average";
